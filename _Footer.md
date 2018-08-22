@@ -1,0 +1,1 @@
+All the material captured in this repo and wiki are to the best of their knowledge the personal opinions of the contributors. But we are frail humans, so if you find some conflict in the material, please let us know by opening an issue. 
