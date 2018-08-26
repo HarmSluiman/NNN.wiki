@@ -7,6 +7,6 @@ The purpose of this project is to reflect our current and evolving understanding
 
 We expect to initially take what may be naive approaches to refactor digital networks in experiments and see if we can simplify the networks while making them more effective and realistic.
 
-[[Nervous system investigation | Nervous system investigation ]]
-[[Observations on neural networks | Observations on neural networks]]
-[[Experimental Areas of NNN | Experimental Areas of NNN]]
+- [[Nervous system investigation | Nervous system investigation ]]
+- [[Observations on neural networks | Observations on neural networks]]
+- [[Experimental Areas of NNN | Experimental Areas of NNN]]
