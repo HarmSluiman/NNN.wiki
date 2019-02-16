@@ -4,7 +4,7 @@ A model of how sensory stimulus is translated to be perceived by the mind
 
 ## General
 
-Stimulus > Afferent Nerve Reaction > Brain stem receives > Interneural response (Brain or brainstem) > Perception (i.g. pain, heat, etc.) > Efferent Nerve reaction (flinch, sweat, etc.)
+Stimulus > Afferent Nerve Reaction > Brain stem receives > Interneural response (Thalamus and/or brainstem) > Perception (i.g. pain, heat, etc.) > Efferent Nerve reaction (flinch, sweat, etc.)
 
 ## Intraneural communication
 
