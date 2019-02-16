@@ -26,3 +26,4 @@ This is a [link](https://github.com/HarmSluiman/NNN/tree/master/nervous%20system
       - Relay: Enable connections between distant circuits, which allows more processing ability.  
 
 - A small number of new neurons are created in limited areas of the brain after adulthood.  Growth has been shown to be stimulated by voluntary exercise and utilizing proteins 'Brain-derived neurotrophic factor' (BDNF) and 'Insulin-like growth factor 1' (IGF-1).
+- In order to form new connections synapses will grow Filopdoia, small finger-like growths which reach out and sense local chemicals or literally touch other cells which triggers the growth of a 'trial' synapse.  
