@@ -28,5 +28,22 @@ Locations are used to simulate existence in a three dimensional space. They can 
 ### An approach to time
 Time is involved in three aspects of this model. It is implemented independently in each nerve, but with a common characteristic. Each factor is implemented with an continuous looping thread as long as the nerve is alive, either simply providing a delay or implementing a time based impact on intervals.
 * Decay
+
+A Nerve flushes all potential once it pushes a signal int an Axon. On a cycle of "boutonDecayCycle" a Bouton will propagate if possible and decay by 100% - "boutonDecayFactor".
+
 * Regeneration
+
+
 * Trigger and Propagation
+
+Once a Energy passes across a Synapse to a dendrite a series of chemical reactions take place based on availability of particular ionized elements and their admission into the dendrite and on to the Nerve. At any point in time signals can arrive to the nerve from various Synapse via the Dendrites and be blended into the same reaction process that eventually builds enough potential to propagate a signal through the Axon. Once propagated the chemical environment will decay until charged again.
+
+The Nerve implementation of this effect waits a number of milliseconds based on "nervePropagationDelay", and then accumulate the current potentials and pushes it down the Axon, and reset the potential to 0.
+
+Once the signal arrives at the terminal end of the Axon is it equally distributed to all the current terminals, which each have a Bouton.
+
+Each Bouton holds the potential until passed a Synapse or decays. The signal fires to a Synapse once it is higher than "boutonMinimumPropagation". Once fired the Synapse can only propagate up to "boutonPropagateAmount". 
+
+On a cycle of "boutonDecayCycle" if the potential in a Bouton is greater than "boutonDendriteAttractionThreshold" nearby Dendrites will either connect via a Synapse or be stimulated to grow 1 space unit closer. This cycle also represent the regeneration of a Synapse.
+
+Once a Bouton has fully decayed or propagate, it will pause for "boutonRefreshCycle". 
