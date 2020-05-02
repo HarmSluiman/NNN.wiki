@@ -33,6 +33,7 @@ A Nerve flushes all potential once it pushes a signal int an Axon. On a cycle of
 
 * Regeneration
 
+A Synapse takes time to regenerate before it can fire again. This is reflected by the cycle time a Bouton waits between propagation/ and attraction attempts.
 
 * Trigger and Propagation
 
