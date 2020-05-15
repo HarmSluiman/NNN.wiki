@@ -1,6 +1,8 @@
 # Visualization concepts
 Three dimensional views of the system can assist in understanding the interactions within the system. Similar to an MRI, the 3D image view is intended to provide a minimum of 3 perspectives of a "Space" instance. The rendering will simply be a set of 3 2D renderings. Given 3 axis of X, Y and Z, or width, height and depth respectively, and example orientation of a human head, the following are provided. Each is rendered as the accumulation of the locations at a point on the third axis.
 
+![CubeHead](https://github.com/HarmSluiman/NNN/blob/master/design/overview/cubeheadAxis.png)
+
 The front has a width or X axis across horizontal dimension of the face, and height or Y as the vertical dimension. 
 
 The top view uses the same X dimension for width, and the depth or Z axis and the vertical dimension. This places the front at the bottom of the view and the back at the top.
