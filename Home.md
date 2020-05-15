@@ -12,3 +12,4 @@ We expect to initially take what may be naive approaches to refactor digital net
 - [[Experimental Areas of NNN | Experimental Areas of NNN]]
 
 - [[Initial Nerve Design and Impl | Initial Nerve Design and Impl ]]
+- [[Initial Visualization sub-project | Initial Visualization ]]
