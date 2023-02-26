@@ -12,4 +12,5 @@ NNN will also investigate growing the connectivity and weights of a network dyna
 
 NNN also considers conclusions/decisions/observations from a network to be a parallel process to stimulating and growing the network. This seems more natural. We need to understand this idea better and it's impact on the concept of continual learning.
 
+### Scalability
 From a practical perspective, the basic software model by default would require massively parallel processing capability for a scaled up nervous system. Frequently this is done using array processing with GPU resources. However the NNN software model doesn't map well to array processing, and testing has shown even simple models stress a standard hyper threaded processor. As a result, this project will also assess alternative way to handle the on demand massive parallelism required to simulate a large network. One possible approach is to implement using "triggers" in an auto scaled database such as MongoDB. The ability to simply use a DB provides many otehr advantages by simply being persistent by default.
